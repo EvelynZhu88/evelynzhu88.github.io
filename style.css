@@ -24,7 +24,7 @@ body {
   top: 0;
   left: 0;
   bottom: 0;
-  width: 220px;
+  width: 280px;
   background-color: #ffd0d7;
   color: #000;
   padding: 40px 24px;
@@ -41,6 +41,27 @@ body {
 
 .sidebar-profile p {
   color: #333;
+}
+
+/* Contact icons under the profile */
+.sidebar-social {
+  display: flex;
+  justify-content: flex-start;
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.social-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #d36a86;
+  transition: transform 0.15s ease, color 0.15s ease;
+}
+
+.social-icon:hover {
+  transform: translateY(-2px);
+  color: #a84a66;
 }
 
 .sidebar-photo {
@@ -74,8 +95,8 @@ body {
 }
 
 .content-area {
-  /* Reserve space for the fixed 220px sidebar with padding (no overflow) */
-  padding: 20px 20px 40px 240px;
+  /* Reserve space for the fixed 280px sidebar with padding (no overflow) */
+  padding: 20px 20px 40px 300px;
   width: 100%;
 }
 
@@ -235,5 +256,9 @@ footer {
   text-align: center;
   padding: 10px;
   color: black;
-  margin-left: 260px;
+  margin-left: 300px;
+}
+
+footer small {
+  font-size: 0.9rem;
 }
